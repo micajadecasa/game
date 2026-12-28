@@ -1,0 +1,6 @@
+{
+  "name": "¿Qué Movida?",
+  "description": "Juego party multijugador local estilo Quiplash en castellano de España con pantalla TV/PC y mandos móviles vía WebRTC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
